@@ -27,4 +27,5 @@ Feel free to reach out at **bpotdar@uwaterloo.ca**, or connect with me on Linked
 [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bpotdar@uwaterloo.ca)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bhavani-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bhavani-potdar/)
 
+## 📊 GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=bhavanipot&show_icons=true&hide_border=true)
