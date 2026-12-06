@@ -1,6 +1,6 @@
 # Hi there, I'm Bhavani!
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1500&color=36BCF7&vCenter=true&width=600&lines=Software+Engineering+%E2%80%A2+Machine+Learning+%E2%80%A2+AI;Computer+Engineering+%40+UWaterloo" alt="Software Engineering • Machine Learning • AI" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1500&color=C084FC&vCenter=true&width=600&lines=Software+Engineering+%E2%80%A2+Machine+Learning+%E2%80%A2+AI;Computer+Engineering+%40+UWaterloo" alt="Software Engineering • Machine Learning • AI" />
 
 I'm a **Computer Engineering student at the University of Waterloo** passionate about **software engineering, machine learning, and AI**.
 I love solving complex problems at the intersection of **technology and innovation**.
